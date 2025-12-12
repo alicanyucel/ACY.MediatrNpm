@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ACY.Mediatr/ACY.Mediatr.csproj" />
+  <Project Path="eTicaret.Application/eTicaret.Application.csproj" />
+  <Project Path="eTicaret.WebApi/eTicaret.WebApi.csproj" />
+</Solution>
